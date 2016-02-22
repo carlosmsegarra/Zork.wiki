@@ -1,3 +1,4 @@
+# Background
 In my Zork, the main character is a man who has lost his baby. The man has to find his son
 in the map, avoiding to be killed by the Troll. The map is formed by a house with 4 rooms
 (Kitchen, Dinning Room, Living Room and Garage) and a garden. The map is also formed
