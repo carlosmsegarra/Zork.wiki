@@ -11,3 +11,6 @@ water with the racket (that is located in the Park (2)).
 ## Winning condition
 The player wins when he finds the baby. This is the only way to win in this game. The player
 loses if the Troll kills him.
+<br />
+<br />
+[Go Home](Home)
