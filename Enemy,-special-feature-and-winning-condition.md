@@ -14,3 +14,5 @@ loses if the Troll kills him.
 <br />
 <br />
 [Go Home](Home)
+<br />
+[Next Page](Locations and items)
