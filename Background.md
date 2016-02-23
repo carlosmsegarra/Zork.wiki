@@ -9,3 +9,5 @@ to do so).
 <br />
 <br />
 [Go Home](Home)
+<br />
+[Next Page](Enemy, special feature and winning condition)
