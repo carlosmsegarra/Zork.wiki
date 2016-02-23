@@ -6,3 +6,6 @@ by a Park which has 2 parts. Finally, at the top­left corner of the map, there 
 The main character is the father and his main goal is to find his son. The Troll will try to stop
 the father from finding the son, so the father has to avoid the troll or kill it (if he has a weapon
 to do so).
+<br />
+<br />
+[Go Home](Home)
